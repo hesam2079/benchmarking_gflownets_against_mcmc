@@ -1,0 +1,44 @@
+# --- 1. Core DL & Math (Already Installed - Keeping versions locked) ---
+# torch==2.10.0
+# torchvision==0.25.0
+# torchaudio==2.10.0
+# numpy==2.2.6
+# pandas==2.3.3
+# scipy==1.15.3
+# networkx==3.4.2
+# matplotlib==3.10.8
+# seaborn==0.13.2
+# scikit-learn==1.7.2
+
+# --- 2. GNN & GFlowNet Essentials (New) ---
+# PyTorch Geometric library
+torch_geometric
+
+# Dependencies for GNNs (These might compile from source since Torch 2.10 is very new)
+# Note: Usually installed via specific --find-links, but for bleeding edge we let pip handle it
+pyg_lib
+torch_scatter
+torch_sparse
+torch_cluster
+torch_spline_conv
+
+# --- 3. Project Management & Config (New - For "Professional" Code) ---
+hydra-core          # For managing configs (yaml)
+omegaconf           # Dependency for Hydra
+tqdm                # Progress bars (Essential for training loops)
+wandb               # Experiment tracking (Optional but recommended)
+
+# --- 4. Development & Quality Assurance (New) ---
+black               # Code formatter
+isort               # Import sorter
+pytest              # Unit testing
+ipykernel           # To ensure Jupyter connection
+
+# --- 5. Web Scraping & Data Tools (General Research) ---
+requests
+beautifulsoup4
+selenium
+webdriver-manager   # Automatically manages browser drivers for Selenium
+lxml
+openpyxl            # Excel support
+plotly              # Interactive charts

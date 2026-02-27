@@ -1,0 +1,12 @@
+defaults:
+  - env: grid_v1
+  - agent: gflownet
+  - _self_ # این خط وارنینگ زرد رنگ هایدرا را حل می‌کند
+
+experiment:
+  n_iterations: 5000
+  batch_size: 2048
+  check_interval: 100 # <--- این خط جا افتاده بود و باعث ارور شد
+
+seed: 42
+device: "cuda"
